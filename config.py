@@ -1,19 +1,19 @@
 # Discord VPS Bot Configuration
 # Keep this file private. Never upload your bot token to GitHub.
 
-BOT_TOKEN = "MTU3NTA0NDM3MzMwNDA0OTcyNA.GncMeP.45vLJZ-UbdD8MUBEFw4OWhqThajPbifRxzq3EM"
+BOT_TOKEN = "MTU3NjA4NDg4MjQ3NDU0MTE0OQ.G3ztaw.3qY9zB_1DfEc90BNneQ7p6zDSa4ex7MH8sMO1Y"
 
 # Discord user IDs allowed to use /admin-vps-list
 ADMIN_IDS = [
-    1210291131301101618,
+    1320732831424450561,
 ]
 
 # ONE fixed resource allocation for EVERY user's VPS.
 # Change these three values to change the allocation for all new VPS instances.
 VPS_RESOURCES = {
-    "ram_gb": 2,
-    "cpu": 2,
-    "disk_gb": 20,
+    "ram_gb": 24,
+    "cpu": 4,
+    "disk_gb": 50,
 }
 
 # IMPORTANT:
